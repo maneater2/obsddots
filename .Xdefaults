@@ -1,0 +1,33 @@
+XIdle.timeout:		30
+XLock.background:	#fff
+XLock.foreground:	#fff
+XLock.icongeometry:	1x1
+XLock.lockdelay:	3
+Xcursor.size:		96
+Xcursor.theme:		dmz
+Xft.dpi:		133
+
+XTerm*faceName:		spleen:pixelsize=24
+XTerm*internalBorder:	10
+XTerm*loginShell:	true
+XTerm*scrollBar:	false
+XTerm*selectToClipboard:true
+
+XTerm*background:	#000
+XTerm*foreground:	#fff
+XTerm*color0:		#000
+XTerm*color1:		#e94b3e
+XTerm*color2:		#a0f161
+XTerm*color3:		#fffe40
+XTerm*color4:		#675cf4
+XTerm*color5:		#d451ff
+XTerm*color6:		#00ffff
+XTerm*color7:		#eee
+XTerm*color8:		#7d7d7d
+XTerm*color9:		#ffbbb5
+XTerm*color10:		#d4ffb3
+XTerm*color11:		#fffe94
+XTerm*color12:		#959eff
+XTerm*color13:		#f4aaff
+XTerm*color14:		#75fffa
+XTerm*color15:		#fff
